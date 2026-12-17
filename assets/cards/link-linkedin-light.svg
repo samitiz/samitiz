@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="44" viewBox="0 0 150 44" role="img" aria-label="LinkedIn">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#1f2328}
+.m{fill:#59636e} .b{font-weight:700} .l0{fill:#ebedf0} .l1{fill:#9be9a8} .l2{fill:#40c463} .l3{fill:#30a14e} .l4{fill:#216e39}
+.fade{animation:fade 12s infinite backwards}
+.drop{animation:drop 12s infinite backwards}
+.flip{animation:flip 12s infinite backwards;transform-box:fill-box;transform-origin:center}
+@keyframes fade{0%{opacity:0}5%,80%{opacity:1}88%,100%{opacity:0}}
+@keyframes drop{0%{opacity:0;transform:translateY(-40px)}6%{opacity:1;transform:none}80%{opacity:1}88%,100%{opacity:0}}
+@keyframes flip{0%{transform:scaleX(0)}6%,80%{transform:scaleX(1)}88%,100%{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="149" height="43" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="16" y="13" width="6" height="6" rx="1" class="l2 fade" style="animation-delay:0.60s"/><rect x="24" y="13" width="6" height="6" rx="1" class="l3 fade" style="animation-delay:0.70s"/><rect x="16" y="21" width="6" height="6" rx="1" class="l4 fade" style="animation-delay:0.80s"/><rect x="24" y="21" width="6" height="6" rx="1" class="l2 fade" style="animation-delay:0.90s"/><text x="42" y="27" font-size="14">LinkedIn</text>
+</svg>
