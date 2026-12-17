@@ -1,37 +1,28 @@
-<a href="https://usamamalook.com"><img src="assets/banner.png" alt="Usama Malook — AI Engineer" width="100%"></a>
+<a href="https://usamamalook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/header-dark.svg"><img src="assets/cards/header-light.svg" alt="Usama Malook, AI engineer building agent platforms, MCP systems and voice AI that run in production. Full Stack AI Engineer at Hyly.AI, Lahore, Pakistan." width="100%"></picture></a>
 
-### AI engineer building agent platforms, MCP systems and voice AI that run in production.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/about-dark.svg"><img src="assets/cards/about-light.svg" alt="About: Full Stack AI Engineer at Hyly.AI; before that led a team of five at Dubizzle Labs across CRM, real-time messaging and voice AI." width="100%"></picture>
 
-Full Stack AI Engineer at **Hyly.AI**, building autonomous agent automation on MCP with coding agents as my daily workflow. Before that I led a team of five at **Dubizzle Labs** across CRM, real-time messaging and voice AI. Five years shipping software from Lahore, Pakistan.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stack-dark.svg"><img src="assets/cards/stack-light.svg" alt="Stack: Python, TypeScript, Node.js, NestJS, FastAPI, LangChain, OpenAI, Claude, PostgreSQL, Redis, RabbitMQ, Docker, AWS, Google Cloud, React, Next.js" width="100%"></picture>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-usamamalook.com-ff3b1d?style=for-the-badge&labelColor=08080a)](https://usamamalook.com) [![Résumé](https://img.shields.io/badge/Résumé-PDF-ff3b1d?style=for-the-badge&labelColor=08080a)](https://usamamalook.com/usama-malook-resume.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-usamamalook-ff3b1d?style=for-the-badge&labelColor=08080a&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/usamamalook/) [![Email](https://img.shields.io/badge/Email-usamasam687%40gmail.com-ff3b1d?style=for-the-badge&labelColor=08080a&logo=gmail&logoColor=white)](mailto:usamasam687@gmail.com)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stats-dark.svg"><img src="assets/cards/stats-light.svg" alt="Contributions, longest streak, active days and years shipping software" width="100%"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/streak-dark.svg"><img src="assets/cards/streak-light.svg" alt="Contribution calendar for the last year with the longest streak highlighted" width="100%"></picture>
 
-### Selected work
+<p>
+<a href="https://usamamalook.com/work/echo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-echo-dark.svg"><img src="assets/cards/project-echo-light.svg" alt="Echo case study" width="49%"></picture></a>
+<a href="https://usamamalook.com/work/mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-command-center-dark.svg"><img src="assets/cards/project-command-center-light.svg" alt="AI Command Center case study" width="49%"></picture></a>
+<a href="https://usamamalook.com/work/loom"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-loom-dark.svg"><img src="assets/cards/project-loom-light.svg" alt="Loom case study" width="49%"></picture></a>
+<a href="https://usamamalook.com/work/wiki"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-wiki-sync-dark.svg"><img src="assets/cards/project-wiki-sync-light.svg" alt="Autonomous Wiki Sync case study" width="49%"></picture></a>
+</p>
 
-Most of my work lives in private company repositories, so each system below links to a written case study instead.
+<p align="center">
+<a href="https://usamamalook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/link-portfolio-dark.svg"><img src="assets/cards/link-portfolio-light.svg" alt="Portfolio" height="44"></picture></a>
+<a href="https://usamamalook.com/usama-malook-resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/link-resume-dark.svg"><img src="assets/cards/link-resume-light.svg" alt="Résumé" height="44"></picture></a>
+<a href="https://github.com/samitiz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/link-github-dark.svg"><img src="assets/cards/link-github-light.svg" alt="GitHub" height="44"></picture></a>
+<a href="https://www.linkedin.com/in/usamamalook/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/link-linkedin-dark.svg"><img src="assets/cards/link-linkedin-light.svg" alt="LinkedIn" height="44"></picture></a>
+<a href="mailto:usamasam687@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/link-email-dark.svg"><img src="assets/cards/link-email-light.svg" alt="Email" height="44"></picture></a>
+</p>
 
-| System | What it does | In production |
-|---|---|---|
-| **[Autonomous Wiki Sync](https://usamamalook.com/work/wiki)** · Hyly.AI | Self-updating docs that re-sync Notion and source repos on every change, serving each team its own format | Shipped in 72 hours with Claude Code |
-| **[AI Command Center](https://usamamalook.com/work/mcp)** · Dubizzle Labs | MCP platform putting 3 CRM products behind one AI client, with permissions routed through each product's own auth | 3 CRMs → 1 client, shipped in a week |
-| **[Echo](https://usamamalook.com/work/echo)** · Dubizzle Labs | AI telesales voice agent: streaming speech-to-text, a LangChain dialogue engine and post-call prompt analysis | 1,000+ calls a day · 95% intent accuracy |
-| **[Loom](https://usamamalook.com/work/loom)** · Dubizzle Labs | Multi-tenant WhatsApp and email platform with Socket.IO, Redis clustering and at-least-once RabbitMQ delivery | 5,000+ conversations a day · 10+ brands |
-| **[SmartDoc](https://usamamalook.com/work/smartdoc)** · Logiks Dev | OCR pipeline with OpenCV preprocessing and a TensorFlow CNN classifying 10+ document types | 500+ documents a day · 98% extraction |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/footer-dark.svg"><img src="assets/cards/footer-light.svg" alt="git push origin main: Everything up-to-date" width="100%"></picture>
 
-### Writing
-
-- **[Route permissions, never copy them](https://usamamalook.com/blog/route-permissions-never-copy-them)**: the one decision behind putting an AI client in front of three CRMs.
-- **[The agent count is not the architecture](https://usamamalook.com/blog/the-agent-count-is-not-the-architecture)**: why a four-agent pipeline works because of its handoffs, not its size.
-
-### Stack
-
-**AI and agents** · LLM agents, Model Context Protocol, multi-agent systems, RAG, LangChain, OpenAI API, Whisper, ElevenLabs, Claude Code<br>
-**Backend** · Python, TypeScript, Node.js, NestJS, FastAPI, WebSockets, RabbitMQ, Redis<br>
-**Data and cloud** · PostgreSQL, MySQL, Elasticsearch, AWS, GCP, Docker, GitHub Actions<br>
-**Frontend** · React, Next.js
-
----
-
-<sub>Building something that has to work in production? Write to me at <a href="mailto:usamasam687@gmail.com">usamasam687@gmail.com</a>.</sub>
+<sub>Most of my work lives in private company repositories, so each system links to a written case study. The cards are SVGs drawn by <a href="scripts/build.mjs">scripts/build.mjs</a> and refreshed daily with my real GitHub numbers.</sub>

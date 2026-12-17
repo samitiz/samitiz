@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="160" viewBox="0 0 410 160" role="img" aria-label="Echo (Dubizzle Labs): AI telesales voice agent: streaming speech-to-text and a LangChain dialogue engine. 1,000+ calls a day · 95% intent accuracy.">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#e6edf3}
+.m{fill:#8b949e} .b{font-weight:700} .l0{fill:#161b22} .l1{fill:#0e4429} .l2{fill:#006d32} .l3{fill:#26a641} .l4{fill:#39d353}
+.fade{animation:fade 12s infinite backwards}
+.drop{animation:drop 12s infinite backwards}
+.flip{animation:flip 12s infinite backwards;transform-box:fill-box;transform-origin:center}
+@keyframes fade{0%{opacity:0}5%,80%{opacity:1}88%,100%{opacity:0}}
+@keyframes drop{0%{opacity:0;transform:translateY(-40px)}6%{opacity:1;transform:none}80%{opacity:1}88%,100%{opacity:0}}
+@keyframes flip{0%{transform:scaleX(0)}6%,80%{transform:scaleX(1)}88%,100%{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}.l4.b{fill:#39d353}</style>
+<rect x=".5" y=".5" width="409" height="159" rx="8" fill="#0d1117" stroke="#30363d"/>
+<rect x="330" y="24" width="9" height="9" rx="2" class="l1 fade" style="animation-delay:0.10s"/><rect x="341" y="24" width="9" height="9" rx="2" class="l4 fade" style="animation-delay:0.18s"/><rect x="352" y="24" width="9" height="9" rx="2" class="l3 fade" style="animation-delay:0.26s"/><rect x="363" y="24" width="9" height="9" rx="2" class="l2 fade" style="animation-delay:0.34s"/><rect x="374" y="24" width="9" height="9" rx="2" class="l1 fade" style="animation-delay:0.42s"/><rect x="330" y="35" width="9" height="9" rx="2" class="l4 fade" style="animation-delay:0.50s"/><rect x="341" y="35" width="9" height="9" rx="2" class="l3 fade" style="animation-delay:0.58s"/><rect x="352" y="35" width="9" height="9" rx="2" class="l2 fade" style="animation-delay:0.66s"/><rect x="363" y="35" width="9" height="9" rx="2" class="l1 fade" style="animation-delay:0.74s"/><rect x="374" y="35" width="9" height="9" rx="2" class="l4 fade" style="animation-delay:0.82s"/><rect x="330" y="46" width="9" height="9" rx="2" class="l3 fade" style="animation-delay:0.90s"/><rect x="341" y="46" width="9" height="9" rx="2" class="l2 fade" style="animation-delay:0.98s"/><rect x="352" y="46" width="9" height="9" rx="2" class="l1 fade" style="animation-delay:1.06s"/><rect x="363" y="46" width="9" height="9" rx="2" class="l4 fade" style="animation-delay:1.14s"/><rect x="374" y="46" width="9" height="9" rx="2" class="l3 fade" style="animation-delay:1.22s"/><text x="24" y="40" font-size="16" class="b">Echo</text><text x="24" y="58" font-size="12" class="m">Dubizzle Labs</text>
+<text x="24" y="82" font-size="12.5">AI telesales voice agent: streaming speech-to-text</text><text x="24" y="100" font-size="12.5">and a LangChain dialogue engine</text><text x="24" y="136" font-size="12.5" class="l4 b">1,000+ calls a day · 95% intent accuracy</text>
+</svg>

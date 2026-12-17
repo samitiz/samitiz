@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-label="About: Full Stack AI Engineer at Hyly.AI: agent automation on MCP. Autonomous Wiki Sync, shipped in 72 hours with Claude Code. AI Command Center: three CRM products behind one AI client. Echo, an AI telesales voice agent: 1,000+ calls a day. Led a team of five at Dubizzle Labs: CRM, messaging, voice AI. Started shipping software in 2021, from Lahore, Pakistan.">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#e6edf3}
+.m{fill:#8b949e} .b{font-weight:700} .l0{fill:#161b22} .l1{fill:#0e4429} .l2{fill:#006d32} .l3{fill:#26a641} .l4{fill:#39d353}
+.fade{animation:fade 12s infinite backwards}
+.drop{animation:drop 12s infinite backwards}
+.flip{animation:flip 12s infinite backwards;transform-box:fill-box;transform-origin:center}
+@keyframes fade{0%{opacity:0}5%,80%{opacity:1}88%,100%{opacity:0}}
+@keyframes drop{0%{opacity:0;transform:translateY(-40px)}6%{opacity:1;transform:none}80%{opacity:1}88%,100%{opacity:0}}
+@keyframes flip{0%{transform:scaleX(0)}6%,80%{transform:scaleX(1)}88%,100%{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}.line{animation:line 12s infinite backwards}@keyframes line{0%{stroke-dashoffset:150;opacity:1}25%,80%{stroke-dashoffset:0;opacity:1}88%,100%{stroke-dashoffset:0;opacity:0}}</style>
+<rect x=".5" y=".5" width="839" height="249" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text x="30" y="36" font-size="13" class="m">$ git log --oneline --graph</text>
+<path d="M40 62V212" stroke="#006d32" stroke-width="2" stroke-dasharray="150" class="line"/>
+<g class="fade" style="animation-delay:0.00s"><rect x="35" y="57" width="10" height="10" rx="2" class="l4" /><text x="60" y="66" font-size="13"><tspan class="m">75a98f6 </tspan><tspan class="l4">(HEAD -&gt; main) </tspan>Full Stack AI Engineer at Hyly.AI: agent automation on MCP</text></g>
+<g class="fade" style="animation-delay:0.55s"><rect x="35" y="87" width="10" height="10" rx="2" class="l4" /><text x="60" y="96" font-size="13"><tspan class="m">5a6a85f </tspan>Autonomous Wiki Sync, shipped in 72 hours with Claude Code</text></g>
+<g class="fade" style="animation-delay:1.10s"><rect x="35" y="117" width="10" height="10" rx="2" class="l4" /><text x="60" y="126" font-size="13"><tspan class="m">ce601c4 </tspan>AI Command Center: three CRM products behind one AI client</text></g>
+<g class="fade" style="animation-delay:1.65s"><rect x="35" y="147" width="10" height="10" rx="2" class="l4" /><text x="60" y="156" font-size="13"><tspan class="m">24a6b2f </tspan>Echo, an AI telesales voice agent: 1,000+ calls a day</text></g>
+<g class="fade" style="animation-delay:2.20s"><rect x="35" y="177" width="10" height="10" rx="2" class="l4" /><text x="60" y="186" font-size="13"><tspan class="m">c995c1f </tspan>Led a team of five at Dubizzle Labs: CRM, messaging, voice AI</text></g>
+<g class="fade" style="animation-delay:2.75s"><rect x="35" y="207" width="10" height="10" rx="2" class="l4" /><text x="60" y="216" font-size="13"><tspan class="m">e8eb5fc </tspan>Started shipping software in 2021, from Lahore, Pakistan</text></g>
+</svg>
